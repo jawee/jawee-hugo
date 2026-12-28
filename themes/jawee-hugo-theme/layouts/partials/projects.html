@@ -4,7 +4,7 @@
     <div class="col-sm">
         {{ $image := .Resources.GetMatch .Params.Image }}
         {{ $scaled := $image.Resize "540x" }}
-        <a class="list-entry-link" href="{{ .Permalink }}"><img src="{{ $scaled.RelPermalink }}" alt="{{ .Params.Title }}"></a>
+        <a class="list-entry-link" href="{{ .Permalink }}"><img src="{{ $scaled.RelPermalink }}" alt="{{ .Title }}"></a>
     </div>
     {{ end }}
 </div>
